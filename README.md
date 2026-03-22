@@ -1,4 +1,37 @@
-# Welcome to your Expo app 👋
+# GrowForward
+
+An expo/react native app made for the MedSprint Hack-a-thon by John, Arabella, Kate, and Pushpita.
+
+## Intent
+
+To motivate patients with Muscular Dystrophy to maintain their exercise goals.
+
+## What it is:
+
+A gamified application that streamlines exercise and provides the user with measured rewards. 
+
+## User Flow:
+
+### Onboarding:
+- Name, specific condition, and trouble areas are filled in
+- User feedback defines their custom plan
+### Exercising:
+- The user fills in their fatigue level, which impacts their recommended exercises for the day - they're encouraged not to overwork
+- All exercises are sorted by difficulty level, roughly adhering to the MRC scale
+- From a list of exercises, the user is able to do the day's regimen all at once or select individual exercises if they can't do it all - all that matters is that they were able to make some form of progress
+- The user is given time for breaks to avoid overexertion
+### The Garden:
+- Over time, the user is able to build a garden
+- Every exercise earns coins, which are used to purchase flowers for a user's garden
+- This model encourages long-term progress - the user is able to build their world over time, and this can only be done through measured, consistent progress
+- This is meant to be accessible to all audiences - everyone, young and old, can find fulfillment in building their own custom world over time, whereas other options (action game, etc) might turn off those not used to it
+### Consistency Score:
+- As opposed to the general streak model, we have chosen to incorporate a consistency score
+- For patients with MD, there may be days they are simply unable to do anything - hospital stays, overwhelming fatigue, etc, that would make a traditional streak model difficult to uphold, and, therefore, discouraging
+- Our solution is a consistency score - as a measured percentage, it encourages the user to maintain a consistent workout schedule without excessive pressure to log in every single day, like a daily chore
+- Different people will have different capabilities and this allows everyone to have their own idea of success
+
+# Default expo build instructions:
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
